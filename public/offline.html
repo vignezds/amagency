@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#14532d">
+        <title>Offline — AM Agencies Theni</title>
+        <style>
+            :root {
+                color-scheme: light;
+            }
+
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                margin: 0;
+                min-height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 1.5rem;
+                font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+                background: linear-gradient(180deg, #dcfce7 0%, #f0fdf4 50%, #dcfce7 100%);
+                color: #052e16;
+            }
+
+            main {
+                width: 100%;
+                max-width: 26rem;
+                border-radius: 1.5rem;
+                background: #ffffff;
+                padding: 2rem;
+                text-align: center;
+                box-shadow: 0 20px 45px rgba(5, 46, 22, 0.12);
+            }
+
+            .mark {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 4rem;
+                height: 4rem;
+                border-radius: 1rem;
+                background: #14532d;
+                color: #ffffff;
+            }
+
+            h1 {
+                margin: 1.25rem 0 0;
+                font-size: 1.5rem;
+                letter-spacing: -0.02em;
+            }
+
+            p {
+                margin: 0.75rem 0 0;
+                font-size: 0.95rem;
+                line-height: 1.6;
+                color: #166534;
+            }
+
+            button {
+                margin-top: 1.5rem;
+                width: 100%;
+                border: 0;
+                border-radius: 0.9rem;
+                background: #14532d;
+                color: #ffffff;
+                padding: 0.9rem 1rem;
+                font-size: 1rem;
+                font-weight: 700;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background: #166534;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <span class="mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 4h2l2.4 10.2a1.5 1.5 0 0 0 1.5 1.2h8.7a1.5 1.5 0 0 0 1.5-1.2L21 7H6" />
+                    <circle cx="9.5" cy="20" r="1.4" />
+                    <circle cx="18" cy="20" r="1.4" />
+                </svg>
+            </span>
+
+            <h1>You are offline</h1>
+            <p>
+                The order builder needs an internet connection to load the latest shop catalog.
+                Reconnect and try again.
+            </p>
+
+            <button type="button" onclick="window.location.reload()">Try again</button>
+        </main>
+    </body>
+</html>
